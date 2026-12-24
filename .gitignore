@@ -1,0 +1,14 @@
+# 데이터 파일 (용량 및 라이선스 보호)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# 파이썬 / 주피터 / Quarto 임시 파일
+__pycache__/
+.ipynb_checkpoints/
+.quarto/
+*_files/
+.DS_Store
