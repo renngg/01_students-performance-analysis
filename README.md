@@ -6,7 +6,7 @@
 정규성, 등분산성 성립 여부에 따른 독립 표본 t 검정과 보완적 검정으로 Mann-Whitney U 검정을 이용합니다. [[보기]](https://github.com/renngg/01_students-performance-analysis/blob/main/notebooks/h-a_t-test.ipynb)
 
 
-### 가설 b. 부모의 학력(`parental_education`)과 시험 대비 과정(`test_prep`)의 이수 여부는 서로 독립이다.
+### 가설 b. 부모의 학력(`parental_education`)과 시험 대비 과정(`test_prep`)의 이수 여부는 서로 독립이 아니다.
 두 범주형 자료의 전체 크기 및 기대도수가 충분히 큰지 확인 후, Chi-square 독립성 검정을 진행합니다. [[보기]](https://github.com/renngg/01_students-performance-analysis/blob/main/notebooks/h-b_chi2-test.ipynb)
 
 
