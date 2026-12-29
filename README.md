@@ -16,3 +16,7 @@
 
 ### 가설 d. 타 변수를 통제한 상태에서 출신(`origin`)은 평균 점수 변동을 추가로 설명한다.
 평균 점수를 여러 범주형 요인에 회귀할 때, 설명력이 약한 것으로 의심되는 요인을 제외한 축소 모형을 구성하여 부분 F-검정을 수행합니다. [[보기]](https://github.com/renngg/01_students-performance-analysis/blob/main/notebooks/h-d_partial_f-test.ipynb)
+
+
+### 가설 e. 타 변수를 통제한 상태에서 출신(`origin`)은 우수 학생(`is_high`) 여부에 대해 유의한 추가 설명력을 갖는다.
+평균 점수가 75점 이상인 학생을 우수 학생(`is_high`), 즉 1로 분류한 이항 반응변수를 여러 범주형 요인에 로지스틱 회귀할 때, 출신(`origin`) 요인을 제외한 축소 모형을 구성하여 가능도비 검정(LRT)를 수행합니다. [[보기]](https://github.com/renngg/01_students-performance-analysis/blob/main/notebooks/h-e_likelihood-ratio_test.ipynb)
