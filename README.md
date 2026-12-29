@@ -1,7 +1,6 @@
 # 01. Students Performance Analysis
 
-학생 시험 점수 데이터(`StudentsPerformance.csv`)를 활용해 성적에 영향을 미칠 것으로 의심되는 요인에 대해 검정합니다.
-
+[Kaggle - Students Performance in Exams](https://www.kaggle.com/code/spscientist/student-performance-in-exams)를 다루며, 분석 결과는 일반화하지 않고 해석합니다.
 
 ### 가설 a. 시험 대비 과정(`test_prep`) 이수 여부에 따라 세 과목 평균 점수(`avg_score`)에 차이가 있다.
 정규성, 등분산성 성립 여부에 따른 독립 표본 t 검정과 보완적 검정으로 Mann-Whitney U 검정을 이용합니다. [[보기]](https://github.com/renngg/01_students-performance-analysis/blob/main/notebooks/h-a_t-test.ipynb)
